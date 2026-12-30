@@ -1,0 +1,12 @@
+{
+  "name": "student-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack Student Registration & Details Portal (React + Node.js Express REST API + SQLite)",
+  "scripts": {
+    "server": "node server/server.js",
+    "client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "node server/server.js"
+  }
+}
